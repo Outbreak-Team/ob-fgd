@@ -37,6 +37,7 @@ GAMES = [
     ('P2CE', 'Portal 2: Community Edition'),
     ('MOMENTUM', 'Momentum Mod'),
     ('TEMPLATEGAME', 'Template Game'),
+    ('OUTBREAK', 'Left 4 Dead 2: Outbreak')
 ]  # type: List[Tuple[str, str]]
 
 GAME_ORDER = [game for game, desc in GAMES]
@@ -51,6 +52,9 @@ FEATURES: Dict[str, Set[str]] = {
              'USE_SLOWTIME', 'INST_IO', 'VSCRIPT', 'PROPCOMBINE', 'USE_TEAM', 'USE_MULTIPLAYER', 'PANORAMA'},
     'MOMENTUM': {'USE_PORTALS', 'INST_IO', 'PROPCOMBINE'},
     'TEMPLATEGAME': {'USE_PAUSE', 'USE_NAV_MESH', 'USE_AI', 'USE_NEXTBOT', 'USE_SAVE_RESTORE', 'INST_IO', 'VSCRIPT', 'PROPCOMBINE', 'USE_TEAM', 'USE_MULTIPLAYER'},
+
+    # todo(erin): what else do we need to add?
+    'OUTBREAK': {'VSCRIPT', 'USE_PAUSE', 'USE_SAVE_RESTORE', 'USE_NAV_MESH', 'USE_NEXTBOT', 'USE_AI', 'USE_MULTIIPLAYER', 'USE_TEAM', 'INST_IO'}
 }
 
 ALL_FEATURES = {
