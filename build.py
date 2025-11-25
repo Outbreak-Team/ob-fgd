@@ -15,7 +15,7 @@ import shutil
 #
 
 # These names are the ones specified inside unify_fgd.py
-GAMES = ['momentum', 'p2ce', 'templategame']
+GAMES = ['momentum', 'p2ce', 'templategame', 'outbreak']
 
 # If new modes are added, modify build_game
 MODES = ['fgd', 'md']
@@ -48,7 +48,12 @@ GAME_OVERRIDES = {
         'tags': [
             'srctools'
         ]
-    }    
+    },
+    'outbreak': {
+        'fgd_output_name': 'l4d2outbreak',
+        'fgd_output_folder': 'l4d2outbreak',
+        'md_output_folder': 'l4d2outbreak'
+    }
 }
 
 #
