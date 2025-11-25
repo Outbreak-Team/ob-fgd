@@ -5,6 +5,22 @@ The repo contains a stripped-down version of [TeamSpen210's HammerAddons](https:
 
 The version of postcompiler that ships with Portal 2: Community Edition is kept in [`StrataSource/HammerAddons`](https://github.com/StrataSource/HammerAddons), separate from the game FGDs.
 
+## How?
+1. Install Python from https://python.org/downloads. Minimum requirement is Python 3.10
+2. Install Strata's fork of srctools
+    ```
+    python -m pip install git+https://github.com/StrataSource/srctools.git
+    ```
+3. EITHER
+    - Double click build.bat and follow the instructions
+    - Run build.bat (or execute python build.py) in a command line:
+        ```
+        build.bat (mode) (game)
+        ```
+
+        Valid modes are ALL, fgd, md  
+        Valid games are ALL, p2ce, momentum, templategame
+
 ## Credits
  * [TeamSpen210's HammerAddons](https://github.com/TeamSpen210/HammerAddons)
  * Some entity sprites are taken from: 
