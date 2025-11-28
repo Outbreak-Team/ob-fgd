@@ -23,6 +23,8 @@
 
 	animateeveryframe(boolean) : "Animate Every Frame" : 1 : "Force this prop to animate every frame. This ensures it immediately transitions to the next animation, but means it's contantly checking this."
 
+	lagcompensate[OUTBREAK](boolean) : "Lag Compensation" : 0 : "Set to Yes to lag compensate this prop, should be use very sparingly!"
+	glowbackfacemult[OUTBREAK](float) : "Glow backface Multiplier" : "1.0" : "What to multiply glow by on backfaces,"
 
 	// Inputs
 	input SetAnimation(string) : "Make this prop play an animation. The parameter should be the name of the animation."

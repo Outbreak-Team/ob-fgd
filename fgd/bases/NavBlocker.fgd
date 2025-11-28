@@ -1,0 +1,17 @@
+@BaseClass 
+	appliesto(+USE_NAV_MESH)
+= NavBlocker
+	[
+	teamtoblock[engine](integer) : "Team(s) to block" : -1 : "Team(s) this entity should block."
+	teamtoblock[OUTBREAK](choices) : "Team(s) to block" : -1 : "Team(s) this entity should block" =
+		[
+		-1: "Everyone"
+		0: "Unassigned"
+		2: "Survivors"
+		3: "Infected"
+		]
+
+	// Inputs
+	input BlockNav(string) : "Starts blocking nav areas."
+	input UnblockNav(void) : "Stops blocking nav areas."
+	]

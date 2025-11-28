@@ -105,6 +105,14 @@
 		26: "item_dynamic_resupply"
 		]
 
+	breakabletype[engine](integer) : "Breakable By" : 0 : "Who can break this?"
+	breakabletype[OUTBREAK](choices) : "Breakable By" : 0 : "Who can break this?" =
+		[
+		0: "Everyone"
+		1: "All Infected"
+		2: "Only Tanks"
+		]
+
 
 	// Inputs
 	input EnableDamageForces(void) : "Damaging the entity applies physics forces to it."
