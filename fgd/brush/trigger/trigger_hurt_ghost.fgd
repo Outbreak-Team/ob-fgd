@@ -1,0 +1,5 @@
+@SolidClass base(trigger_hurt) 
+	appliesto(OUTBREAK)
+= trigger_hurt_ghost: "A trigger volume that damages entities (and ghosts) that touch it."
+	[
+	]

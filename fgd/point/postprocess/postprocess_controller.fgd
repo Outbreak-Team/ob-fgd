@@ -7,8 +7,10 @@
 	localcontraststrength(float) : "Local contrast strength [-1..x]" : "0"
 	localcontrastedgestrength(float) : "Local contrast edge strength [0..1]" : "0"
 
-	vignettestart(float) : "Vignette start distance [0..1]" : "0.8"
-	vignetteend(float) : "Vignette end distance [0..x]" : "1.1"
+	vignettestart[!OUTBREAK](float) : "Vignette start distance [0..1]" : "0.8"
+	vignettestart[OUTBREAK](float) : "Vignette start distance [0..1]" : "1"
+	vignetteend[!OUTBREAK](float) : "Vignette end distance [0..x]" : "1.1"
+	vignetteend[OUTBREAK](float) : "Vignette end distance [0..x]" : "2"
 
 	vignetteblurstrength(float) : "Vignette blur strength [0..1]" : "0"
 	fadetoblackstrength(float) : "Fade to black strength [0..1]" : "0"

@@ -1,0 +1,5 @@
+@SolidClass base(func_brush) 
+	appliesto(OUTBREAK)
+= func_playerinfected_clip: "Simple Clip brush that blocks player infected movement."
+	[
+	]

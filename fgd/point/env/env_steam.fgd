@@ -25,11 +25,15 @@
 	startsize(integer) : "Particle start size" : 10 : "The initial size of the particles after they spawn."
 	endsize(integer) : "Particle end size" : 25 : "The size of the particles at the point at which they are removed."
 	rate(integer) : "Emission rate" : 26 : "The rate of particle emission. i.e. particles per second."
-	rendercolor(color255) : "Color (R G B)" : "60 65 68" : "The color of the steam. Only has an effect if the Emissive flag is on, "+
+	rendercolor[!OUTBREAK](color255) : "Color (R G B)" : "60 65 68" : "The color of the steam. Only has an effect if the Emissive flag is on, "+
+		"but can otherwise be used to set the color shown in Hammer."
+	rendercolor[OUTBREAK](color255) : "Color (R G B)" : "255 255 255" : "The color of the steam. Only has an effect if the Emissive flag is on, "+
 		"but can otherwise be used to set the color shown in Hammer."
 	jetlength(integer) : "Length of steam jet" : 80 : "The length of the jet determines the lifetime of each particle."
 	renderamt(integer) : "Translucency" : 255
 	rollspeed(float) : "Spin Speed" : 8 : "How fast do the particles spin"
+
+	startnoise[OUTBREAK](sound) : "Start Sound" : : "Sound to play when starting emission."
 
 	// Inputs
 	input TurnOn(void) : "Turns the steam jet on."

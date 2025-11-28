@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawnOptionalScavenge, WeaponSpawn) 
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/Weapons/w_sniper_mini14.mdl")
+= weapon_hunting_rifle_spawn: "Hunting Rifle"
+	[
+	]

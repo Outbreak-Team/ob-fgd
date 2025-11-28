@@ -1,0 +1,6 @@
+@PointClass base(BaseEntityPoint, EnableDisable)
+	appliesto(OUTBREAK)
+	iconsprite(editor/info_zombie_border)
+= info_zombie_border: "No zombies will spawn behind this entity."
+	[
+	]

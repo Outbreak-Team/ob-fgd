@@ -1,0 +1,5 @@
+@SolidClass base(Trigger) 
+	appliesto(OUTBREAK)
+= trigger_auto_crouch: "Allows players touching the trigger to auto-crouch."
+	[
+	]

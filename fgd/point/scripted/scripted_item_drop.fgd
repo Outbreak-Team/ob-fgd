@@ -1,0 +1,6 @@
+@PointClass base(BaseEntityPhysics, SetModel) 
+	appliesto(OUTBREAK)
+	studioprop()
+= scripted_item_drop: "An item with basic physics that detects player touch."
+	[
+	]

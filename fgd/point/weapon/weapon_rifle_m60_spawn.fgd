@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawn) 
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/Weapons/w_m60.mdl")
+= weapon_rifle_m60_spawn: "M60 Machinegun"
+	[
+	]

@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawn) 
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/Weapons/w_shotgun.mdl")
+= weapon_pumpshotgun_spawn: "Pump Shotgun"
+	[
+	]

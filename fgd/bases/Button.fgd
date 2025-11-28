@@ -200,6 +200,8 @@
 		8: "[EH] Maintenance area"
 		]
 
+	glow[OUTBREAK](target_destination) : "Glow Entity" : : "The name of an entity that will get the +use glow for this button."
+
 	// Inputs
 	input Lock(void) : "Lock the button, preventing it from functioning."
 	input Unlock(void) : "Unlock the button, allowing it to function."

@@ -1,0 +1,5 @@
+@PointClass base(WeaponSpawn, SetModel) 
+	appliesto(OUTBREAK)
+= weapon_ammo_spawn: "Ammo"
+	[
+	]

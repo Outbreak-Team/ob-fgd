@@ -1,0 +1,5 @@
+@SolidClass base(Trigger)
+	appliesto(OUTBREAK)
+= trigger_upgrade_laser_sight: "Gives laser sight upgrade to players that touch."
+	[
+	]

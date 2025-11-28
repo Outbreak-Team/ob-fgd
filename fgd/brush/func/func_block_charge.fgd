@@ -1,0 +1,5 @@
+@SolidClass base(func_brush) 
+	appliesto(OUTBREAK)
+	= func_block_charge: "Chargers will not charge through this brush"
+	[
+	]

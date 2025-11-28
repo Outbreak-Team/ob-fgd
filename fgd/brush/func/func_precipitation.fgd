@@ -1,7 +1,9 @@
 @SolidClass base(BaseEffectBrush) 
 = func_precipitation: "A brush entity that creates rain and snow inside its volume."
 	[
-	renderamt(integer) : "Density (0-100%)" : 5 : "This is the amount of particles that fall down from top side of brush. " +
+	renderamt[!OUTBREAK](integer) : "Density (0-100%)" : 5 : "This is the amount of particles that fall down from top side of brush. " +
+		"However distance from first particle to second depends on a brush volume size!"
+	renderamt[OUTBREAK](integer) : "Density (0-100%)" : 100 : "This is the amount of particles that fall down from top side of brush. " +
 		"However distance from first particle to second depends on a brush volume size!"
 	rendercolor(color255) : "Color (R G B)" : "100 100 100" : "Color added to sprites which are rendered transparently (probably rain and snow particles)"
 	preciptype[engine](integer) : "Precipitation Type" : 0
@@ -14,13 +16,17 @@
 		4: "Particle Rain"
 		5: "Particle Ash"
 		6: "Particle Rainstorm"
-		7: "Particle Snow"
+		7: "Particle Snow" [!OUTBREAK]
+		7: "Particle Bugs" [OUTBREAK]
+		8: "Particle Smoke" [OUTBREAK]
 		]
 
 	innerdistance(float) : "Inner particle distance" : -1 : "Distance between the inner and outer particle systems. If not set, this will be automatically selected from the precipitation type keyvalue."
 	innernearparticle(particlesystem) : "Inner near system" : "" : "Name of the inner near particle system. If not set, this will be automatically selected from the precipitation type keyvalue."
 	innerfarparticle(particlesystem) : "Inner far system" : "" : "Name of the inner far particle system. If not set, this will be automatically selected from the precipitation type keyvalue."
 	outerparticle(particlesystem) : "Outer system" : "" : "Name of the outer particle system. If not set, this will be automatically selected from the precipitation type keyvalue."
+	minSpeed[OUTBREAK](float) : "Minimum speed (snowfall only)" : 25
+	maxSpeed[OUTBREAK](float) : "Maximum speed (snowfall only)" : 35
 
 	input Alpha(integer) : "Changes the density of the rain, " +
 	"and may add additional particle effects like fog or leaves. " +

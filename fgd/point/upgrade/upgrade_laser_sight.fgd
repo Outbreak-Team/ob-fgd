@@ -1,0 +1,6 @@
+@PointClass base(BaseEntityPoint) 
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/Weapons/w_laser_sights.mdl")
+= upgrade_laser_sight
+	[
+	]

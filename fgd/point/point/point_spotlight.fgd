@@ -18,6 +18,7 @@
 	hdrcolorscale(float) : "HDR color scale." : "0.7" : "float value to multiply sprite color by when running in HDR mode."
 	ignoresolid(boolean) : "Ignore Solid" : 0 : "If set, this spotlight won't trace for solids."
 	brightness(integer) : "Brightness" : 64 : "Integer value representing spotlight brightness (0-255)"
+	HaloScale[OUTBREAK](float) : "Halo size scale." : 60 : "float value to determine the size of the halo."
 
 	// Inputs
 	input LightOn(void) : "Turn the spotlight on."

@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawnOptionalScavenge, WeaponSpawn) 
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/Weapons/w_autoshot_m4super.mdl")
+= weapon_autoshotgun_spawn: "Auto Shotgun"
+	[
+	]

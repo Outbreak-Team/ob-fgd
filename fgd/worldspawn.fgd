@@ -6,6 +6,7 @@
 
 	skyname(string) : "SkyBox Texture Name" : : "Texture used for the 2D skybox."
 	skyname[P2CE](string) : "SkyBox Texture Name" : "sky_black_nofog" : "Texture used for the 2D skybox."
+	skyname[OUTBREAK](string)          : "SkyBox Texture Name" : "sky_l4d_rural02_hdr" : "Texture used for the 2D skybox."
 
 	chaptertitle(string) : "Chapter Title" : : "Chapter Title that appears onscreen when this level starts."
 
@@ -18,6 +19,26 @@
 		0: "No, keep current"
 		1: "Yes, clear previous levels"
 		]
+
+	timeofday[engine](integer) : "Time of day" : 0
+	timeofday[OUTBREAK](choices) : "Time of day" : 0 =
+		[
+		0: "Midnight"
+		1: "Dawn"
+		2: "Morning"
+		3: "Afternoon"
+		4: "Dusk"
+		5: "Evening"
+		]
+
+	startmusictype[engine](integer) : "Start Music Type" : 0
+	startmusictype[OUTBREAK](choices) : "Start Music Type" : 0 =
+		[
+		0: "Mission Start"
+		1: "Check Point"
+		]
+
+	musicpostfix[OUTBREAK](string) : "Music Post-Fix String" : "Waterfront"
 
 	maxoccludeearea(float) : "Max occludee area" : 0 : "[Used on PC] Prevents occlusion testing for entities that take up more than X% of the screen."
 	minoccluderarea(float) : "Min occluder area" : 0 : "[Used on PC] Prevents occluders from being used if they take up less than X% of the screen."

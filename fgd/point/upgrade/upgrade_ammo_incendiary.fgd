@@ -1,0 +1,7 @@
+@PointClass base(BaseEntityPoint) 
+	appliesto(OUTBREAK)
+	studioprop("models/props/terror/incendiary_ammo.mdl")
+= upgrade_ammo_incendiary
+	[
+	count(integer) : "Count" : 4 : "Max number of upgrades given before disappearing."
+	]
