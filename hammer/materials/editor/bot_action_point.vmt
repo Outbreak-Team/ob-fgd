@@ -1,0 +1,7 @@
+Sprite
+{
+	$baseTexture "editor/bot_action_point"
+	$spriteorientation "vp_parallel"
+	$spriteorigin "[.5 .5]"
+	$no_fullbright 1
+}

@@ -1,0 +1,7 @@
+Sprite
+{
+	$baseTexture "editor/filter_base"
+	$spriteorientation "vp_parallel"
+	$spriteorigin "[.5 .5]"
+	$no_fullbright 1
+}

@@ -1,5 +1,5 @@
 @PointClass base(BaseEntityPoint, BaseLight, Angles) 
-	iconsprite("editor/ficool2/light_environment.vmt") 
+	iconsprite("editor/light_environment.vmt") 
 	color(255 255 0)
 	lightprop("models/editor/spot.mdl")
 = light_environment: "A global spotlight, also known as the sun. Sets the color and angle of the light from the sun/moon and sky. Light emitted by this entity will be projected from brushes that have skybox tool textures applied."

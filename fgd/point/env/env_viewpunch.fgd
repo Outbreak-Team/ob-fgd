@@ -1,6 +1,6 @@
 @PointClass base(BaseEntityPoint) 
 	sphere()
-	iconsprite("editor/ficool2/env_viewpunch.vmt")
+	iconsprite("editor/env_viewpunch.vmt")
 	color(200 200 0)
 = env_viewpunch: "Causes a view punch on players."
 	[

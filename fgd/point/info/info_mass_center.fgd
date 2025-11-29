@@ -2,7 +2,7 @@
 // then kills itself. So there's no point adding any other BaseEntityPoint options.
 @PointClass 
 	halfgridsnap
-	iconsprite("editor/ficool2/info_mass_center.vmt")
+	iconsprite("editor/info_mass_center.vmt")
 	color(128 128 128) 
 	line(128 128 128, targetname, target)
 = info_mass_center: "An entity that overrides the mass center of the target physics object, " +

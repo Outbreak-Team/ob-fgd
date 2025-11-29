@@ -1,6 +1,6 @@
 @PointClass base(BaseEntityPoint)
 	appliesto(+USE_SAVE_RESTORE)
-	iconsprite("editor/ficool2/player_loadsaved")
+	iconsprite("editor/player_loadsaved")
 = player_loadsaved: "Load Auto-Saved game"
 	[
 	duration(string) : "Fade Duration (seconds)" : "2"

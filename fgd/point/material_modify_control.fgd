@@ -1,7 +1,7 @@
 @PointClass base(BaseEntityPoint)  
 	color(0 100 250) 
 	line(255 255 0, targetname, parentname) 
-	iconsprite("editor/ficool2/material_modify_control.vmt")
+	iconsprite("editor/material_modify_control.vmt")
  = material_modify_control: "An entity that can be used to directly control material vars. " +
  "To use it, you need to add the MaterialModify or MaterialModifyAnimated proxy to the material you intend to change. " +
  "Parent this entity the entity who's material you want to control. " +

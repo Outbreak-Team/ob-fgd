@@ -1,5 +1,5 @@
 @PointClass base(BaseEntityPoint)
-	iconsprite("editor/ficool2/light_dynamic.vmt") 
+	iconsprite("editor/light_dynamic.vmt") 
 	sphere(distance) 
 	lightcone() 
 	line(255 255 255, targetname, target)

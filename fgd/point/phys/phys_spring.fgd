@@ -1,7 +1,7 @@
 @PointClass base(BaseEntityPoint)
 	halfgridsnap
 	color(128 128 128) 
-	iconsprite("editor/ficool2/phys_spring")
+	iconsprite("editor/phys_spring")
 	line(128 128 128, targetname, attach1) 
 	line(128 128 128, targetname, attach2) 
 	line(128 128 128, targetname, attach1, targetname, attach2) 

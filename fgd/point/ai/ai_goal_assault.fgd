@@ -1,6 +1,6 @@
 @PointClass base(BaseEntityPoint)
 	appliesto(+USE_AI)
-	iconsprite("editor/ficool2/ai_goal_assault")
+	iconsprite("editor/ai_goal_assault")
 = ai_goal_assault: "AI Goal Assault"
 	[
 	actor(target_name_or_class) : "Actor(s) to affect" : : "NPC's that should perform this assault"
