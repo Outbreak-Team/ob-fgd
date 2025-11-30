@@ -1,0 +1,5 @@
+@SolidClass base(BaseEntityBrush) 
+	appliesto(OUTBREAK)
+= func_nav_connection_blocker: "A brush entity that prevents navigation mesh (on creation) connections to be made through its volume."
+	[
+	]

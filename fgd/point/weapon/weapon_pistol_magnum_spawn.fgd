@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawn) 
+ 	appliesto(OUTBREAK)
+	studioprop("models/w_models/Weapons/w_desert_eagle.mdl")
+= weapon_pistol_magnum_spawn: "Magnum Pistol"
+	[
+	]

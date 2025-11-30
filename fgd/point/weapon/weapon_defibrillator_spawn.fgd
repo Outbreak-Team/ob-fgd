@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawnSingle)
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/weapons/w_eq_defibrillator.mdl")
+= weapon_defibrillator_spawn: "Defibrillator"
+	[
+	]

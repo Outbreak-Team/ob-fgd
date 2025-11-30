@@ -1,7 +1,7 @@
 @PointClass base(BaseEntityPoint, ResponseContext, EnableDisable)
 	appliesto(+USE_AI)
 	line(255 255 255, targetname, subject)
-	iconsprite("editor/ficool2/ai_speechfilter.vmt")
+	iconsprite("editor/ai_speechfilter.vmt")
 = ai_speechfilter: "An entity that can be used to control the idle speech patterns of a set of NPCs."
 	[
 	subject(target_destination) : "Subject(s)" : : "This is the NPC(s) whose speech we're filtering. May be a targetname or a classname."

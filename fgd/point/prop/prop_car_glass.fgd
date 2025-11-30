@@ -1,0 +1,8 @@
+@PointClass base(prop_dynamic) 
+	appliesto(OUTBREAK)
+	studioprop()
+	sphere(fademindist)
+	sphere(fademaxdist)
+= prop_car_glass: "This class is the same as prop_dynamic, with a car alarm."
+	[
+	]

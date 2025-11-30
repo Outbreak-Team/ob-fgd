@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawn)
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/Weapons/w_rifle_B.mdl")
+= weapon_rifle_desert_spawn: "Desert Rifle"
+	[
+	]

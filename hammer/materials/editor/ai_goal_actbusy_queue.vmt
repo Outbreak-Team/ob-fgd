@@ -1,0 +1,7 @@
+Sprite
+{
+	$baseTexture "editor/ai_goal_actbusy_queue"
+	$spriteorientation "vp_parallel"
+	$spriteorigin "[.5 .5]"
+	$no_fullbright 1
+}

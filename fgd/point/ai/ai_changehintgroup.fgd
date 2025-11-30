@@ -1,7 +1,7 @@
 @PointClass base(BaseEntityPoint)
 	appliesto(+USE_AI)
 	sphere() 
-	iconsprite("editor/ficool2/ai_changehintgroup")
+	iconsprite("editor/ai_changehintgroup")
 = ai_changehintgroup: "Change Hint Group"
 	[
 	searchtype[engine](integer) : "Search Type" : 0

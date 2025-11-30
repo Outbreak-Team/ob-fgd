@@ -1,0 +1,6 @@
+@PointClass base(BaseEntityPoint)
+	appliesto(OUTBREAK)
+	iconsprite(editor/info_ambient_mob_end)
+= info_ambient_mob_end: "End location for an ambient mob."
+	[
+	]

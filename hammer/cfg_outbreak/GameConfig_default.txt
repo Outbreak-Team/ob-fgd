@@ -1,0 +1,26 @@
+"Games"
+{
+    "Left 4 Dead 2: Outbreak"
+    {
+        // NOTE: All of these paths are in relation to where hammer.exe is!!!
+        "GameDir"		"..\..\l4d2outbreak"
+        "Hammer"
+        {
+            "GameData0"		"..\..\l4d2outbreak\l4d2outbreak.fgd"
+            "DefaultTextureScale"		"0.250000"
+            "DefaultLightmapScale"		"16"
+            "GameExe"		"l4d2outbreak.exe"
+            "DefaultSolidEntity"		"func_detail"
+            "DefaultPointEntity"		"info_player_start"
+            "BSP"		"vbsp.exe"
+            "Vis"		"vvis.exe"
+            "Light"		"vrad.exe"
+            "PostCompiler"		""
+            "GameExeDir"		""
+            "MapDir"		"..\..\sdk_content\maps"
+            "BSPDir"		"..\..\l4d2outbreak\maps"
+            "CordonTexture"		"tools/toolsskybox"
+            "MaterialExcludeCount"		"0"
+        }
+    }
+}

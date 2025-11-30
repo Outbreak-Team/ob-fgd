@@ -79,8 +79,8 @@
 		1: "Backward"
 		]
 
-	solidbsp[engine](boolean) : "Solid Type" : 1
-	solidbsp(choices) : "Solid Type" : 1 : "How to calculate collisions. BSP is more rudimentarty but allows more stable collision with players." =
+	solidbsp[engine](boolean) : "Solid Type" : 0
+	solidbsp(choices) : "Solid Type" : 0 : "How to calculate collisions. BSP is more rudimentarty but allows more stable collision with players." =
 		[
 		0: "VPhysics"
 		1: "BSP"

@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawn) 
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/weapons/w_grenade_launcher.mdl")
+= weapon_grenade_launcher_spawn: "Grenade Launcher"
+	[
+	]

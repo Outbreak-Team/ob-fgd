@@ -1,5 +1,5 @@
 @PointClass base(BaseEntityPoint) 
-	iconsprite("editor/ficool2/point_angularvelocitysensor")
+	iconsprite("editor/point_angularvelocitysensor")
 	color(0 100 250) 
 	line(0 100 250, targetname, target) 
 = point_angularvelocitysensor: "An entity that detects if another entity's angular velocity meets or exceeds a threshold value."

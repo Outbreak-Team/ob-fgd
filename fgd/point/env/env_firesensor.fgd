@@ -1,7 +1,7 @@
 @PointClass base(BaseEntityPoint)
 	sphere(fireradius) 
 	color(200 200 0) 
-	iconsprite("editor/ficool2/env_firesensor.vmt")
+	iconsprite("editor/env_firesensor.vmt")
 = env_firesensor: "An entity that detects changes in heat nearby."
 	[
 	spawnflags(flags) =

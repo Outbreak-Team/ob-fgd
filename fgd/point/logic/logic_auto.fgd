@@ -43,4 +43,5 @@
 	output OnBackgroundMap(void) : "Fired when the map is loaded as a background to the main menu."
 	output OnMultiNewMap[+USE_MULTIPLAYER](void) : "Fired only in multiplayer, when a new map is loaded."
 	output OnMultiNewRound[+USE_MULTIPLAYER](void) : "Fired only in multiplayer, when a new round is started. Only fired in multiplayer games that use round-based gameplay."
+	output OnDemoMapSpawn[OUTBREAK](void) : "Fired when the map is loaded in Demo Mode."
 	]

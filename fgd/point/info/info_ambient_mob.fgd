@@ -1,0 +1,6 @@
+@PointClass base(BaseEntityPoint)
+	appliesto(OUTBREAK)
+	iconsprite(editor/info_ambient_mob)
+= info_ambient_mob: "Universal ambient mob start/end. (Use with care!)"
+	[
+	]

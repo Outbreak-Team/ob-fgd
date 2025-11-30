@@ -1,0 +1,6 @@
+@PointClass base(BaseEntityPoint) 
+	appliesto(OUTBREAK)
+	studio("models/editor/cone_helper.mdl")
+= info_particle_target: "An entity that is a target for particle system control points."
+	[
+	]

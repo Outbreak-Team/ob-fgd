@@ -18,8 +18,8 @@
 	
 	invert_exclusion[+USE_AI](boolean) : "Invert NPC class exclusion" : "0" : "If set, then the excluded NPC class will consider this brush solid, and all other NPC classes will consider it non-solid."
 
-	solidbsp[engine](boolean) : "Solid Type" : 1
-	solidbsp(choices) : "Solid Type" : 1 : "How to calculate collisions. BSP is more rudimentary but allows more stable collision with players." =
+	solidbsp[engine](boolean) : "Solid Type" : 0
+	solidbsp(choices) : "Solid Type" : 0 : "How to calculate collisions. BSP is more rudimentary but allows more stable collision with players." =
 		[
 		0: "VPhysics"
 		1: "BSP"

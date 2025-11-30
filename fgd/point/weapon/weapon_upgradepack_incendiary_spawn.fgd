@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawnSingle) 
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/weapons/w_eq_incendiary_ammopack.mdl")
+= weapon_upgradepack_incendiary_spawn: "Upgrade Pack - Incendiary"
+	[
+	]

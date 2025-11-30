@@ -1,7 +1,7 @@
 @PointClass base(BaseEntityPoint)
 	appliesto(+USE_AI)
 	color(0 0 255) 
-	iconsprite("editor/ficool2/logic_scene_list_manager.vmt") 
+	iconsprite("editor/logic_scene_list_manager.vmt") 
 	color(240 180 250) 
 	line(240 180 250, targetname, scene0) 
 	line(240 180 250, targetname, scene1) 

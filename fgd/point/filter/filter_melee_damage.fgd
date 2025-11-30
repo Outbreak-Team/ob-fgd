@@ -1,0 +1,12 @@
+@FilterClass base(filter_base) 
+	appliesto(OUTBREAK)
+= filter_melee_damage: "A damage filter that filters by the damage, allowing only melee damage. " +
+	"The Damage Type specifies which types of melee damage are allowed."
+	[
+	damagetype(choices) : "Damage type" : 64 : "The damage type to filter by. Allows the specified damage type." =
+		[
+		0: "All Melee Damage"
+		4: "only SLASH"
+		128: "only CLUB"
+		]
+	]

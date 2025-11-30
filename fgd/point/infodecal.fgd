@@ -9,6 +9,7 @@
 	lowpriority[+USE_SAVE_RESTORE](boolean) : "Low Priority" : 1 : "Allow the decal to be overwritten by other decals when needed. " +
 		"This also makes the decal not persist across savegames."
 	lowpriority[-USE_SAVE_RESTORE](boolean) : "Low Priority" : 1 : "Allow the decal to be overwritten by other decals when needed."
+	ApplyEntity[OUTBREAK](target_destination) : "Apply Entity" : : "An optional entity to apply the decal to.  If this is empty, the decal will locate the entity by tracing."
 
 	// Inputs
 	input Activate(void) : "Force the decal to apply itself to the world."

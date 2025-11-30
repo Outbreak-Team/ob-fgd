@@ -43,4 +43,6 @@
 	input SetMaxDensityLerpTo(float) : "Set max density lerp to."
 	input SetZoomFogScale(void) : "Set the value the fog will scale the default value by when players are zoomed in (scoped)."
 	input ActivateAllPlayers[+USE_MULTIPLAYER](void) : "Activates this fog controller for all players"
+	input Set2DSkyboxFogFactor[OUTBREAK](float) : "Set the current amount of fog to blend into the 2D skybox.  0 is no fog, 1 is fully fogged."
+	input Set2DSkyboxFogFactorLerpTo[OUTBREAK](float) : "Set the amount of fog to blend into the 2D skybox to lerp to.  0 is no fog, 1 is fully fogged."
 	]

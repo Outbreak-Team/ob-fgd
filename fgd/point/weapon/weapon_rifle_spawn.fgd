@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawnOptionalScavenge, WeaponSpawn) 
+	appliesto(OUTBREAK)
+	studioprop("models/w_models/Weapons/w_rifle_m16a2.mdl")
+= weapon_rifle_spawn: "Assault Rifle"
+	[
+	]

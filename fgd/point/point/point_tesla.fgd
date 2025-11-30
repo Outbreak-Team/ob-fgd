@@ -1,5 +1,5 @@
 @PointClass base(BaseEntityPoint) 
-	iconsprite("editor/ficool2/point_tesla")
+	iconsprite("editor/point_tesla")
 	color(200 200 0)
 	line(255 255 0, targetname, m_SourceEntityName)
 	sphere(m_flRadius)

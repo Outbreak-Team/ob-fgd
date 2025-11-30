@@ -1,0 +1,6 @@
+@PointClass base(WeaponSpawnSingle) 
+ 	appliesto(OUTBREAK)
+	studioprop("models/w_models/weapons/w_eq_adrenaline.mdl")
+= weapon_adrenaline_spawn: "Adrenaline"
+	[
+	]

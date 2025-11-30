@@ -8,6 +8,10 @@
 	damage[P2CE](integer) : "Damage" : 100000 : "The amount of damage done to entities that touch this trigger. " +
 		"The damage is done every half-second. See also 'Damage Model' for extra details on how damage can be dealt."
 
+	// L4D2 changes this to 10
+	damage[OUTBREAK](integer) : "Damage" : 10 : "The amount of damage done to entities that touch this trigger. " +
+		"The damage is done every half-second. See also 'Damage Model' for extra details on how damage can be dealt."
+
 	damagecap(integer) : "Damage Cap" : 20 : "The maximum amount of damage that can be dealt when using the Doubling w/Forgiveness damage model."
 
 	damagemodel[engine](integer) : "Damage Model" : 0
@@ -20,6 +24,9 @@
 		]
 
 	nodmgforce(boolean) : "Zero Damage Force" : 0 : "Should the damaged entity receive no physics force from this trigger."
+	damageforce[OUTBREAK](vector) : "Damage Force Override"
+
+	thinkalways[OUTBREAK](boolean) : "Always think every frame" : 0 : "Normally triggers think every half second, in some cases you may need to request it to damage every frame. This is expensive!"
 
 	// Inputs
 	input SetDamage(float) : "Set a new amount of damage for this trigger."
