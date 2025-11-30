@@ -35,64 +35,32 @@ jobs:
         run: python -m pip install git+https://github.com/StrataSource/srctools.git
 
       - name: FGD build and folder copy
-        run: .\build.bat fgd all
+        run: .\build.bat fgd outbreak
 
-      - name: Zip Momentum FGD
+      - name: Zip l4d2outbreak FGD
         uses: thedoctor0/zip-release@master
         with:
           type: 'zip'
-          directory: ./${{ env.FGD_BUILD_DIR }}/momentum/
-          filename: 'fgd-momentum.zip'
-
-      - name: Zip P2CE FGD
-        uses: thedoctor0/zip-release@master
-        with:
-          type: 'zip'
-          directory: ./${{ env.FGD_BUILD_DIR }}/p2ce/
-          filename: 'fgd-p2ce.zip'
-
-      - name: Zip templategame FGD
-        uses: thedoctor0/zip-release@master
-        with:
-          type: 'zip'
-          directory: ./${{ env.FGD_BUILD_DIR }}/templategame/
-          filename: 'fgd-templategame.zip'
+          directory: ./${{ env.FGD_BUILD_DIR }}/l4d2outbreak/
+          filename: 'fgd-l4d2outbreak.zip'
 
       - name: MD build
-        run: .\build.bat md all
+        run: .\build.bat md outbreak
 
-      - name: Zip Momentum MD
+      - name: Zip l4d2outbreak MD
         uses: thedoctor0/zip-release@master
         with:
           type: 'zip'
-          directory: ./${{ env.MD_BUILD_DIR }}/momentum/
-          filename: 'md-momentum.zip'
-
-      - name: Zip P2CE MD
-        uses: thedoctor0/zip-release@master
-        with:
-          type: 'zip'
-          directory: ./${{ env.MD_BUILD_DIR }}/p2ce/
-          filename: 'md-p2ce.zip'
-          
-      - name: Zip templategame MD
-        uses: thedoctor0/zip-release@master
-        with:
-          type: 'zip'
-          directory: ./${{ env.MD_BUILD_DIR }}/templategame/
-          filename: 'md-templategame.zip'
+          directory: ./${{ env.MD_BUILD_DIR }}/l4d2outbreak/
+          filename: 'md-l4d2outbreak.zip'
 
       - name: Artifact Upload
         uses: actions/upload-artifact@v4
         with:
           name: build_${{ github.event.inputs.version }}-${{ github.sha }}
           path: |
-            ./${{ env.FGD_BUILD_DIR }}/momentum/fgd-momentum.zip
-            ./${{ env.FGD_BUILD_DIR }}/p2ce/fgd-p2ce.zip
-            ./${{ env.FGD_BUILD_DIR }}/templategame/fgd-templategame.zip
-            ./${{ env.MD_BUILD_DIR }}/momentum/md-momentum.zip
-            ./${{ env.MD_BUILD_DIR }}/p2ce/md-p2ce.zip
-            ./${{ env.MD_BUILD_DIR }}/templategame/md-templategame.zip
+            ./${{ env.FGD_BUILD_DIR }}/l4d2outbreak/fgd-l4d2outbreak.zip
+            ./${{ env.MD_BUILD_DIR }}/l4d2outbreak/md-l4d2outbreak.zip
           if-no-files-found: error
 
       - name: Get previous tag
@@ -113,12 +81,8 @@ jobs:
         with:
           tag_name: ${{ steps.next.outputs.version }}
           files: |
-            ${{ env.FGD_BUILD_DIR }}/momentum/fgd-momentum.zip
-            ${{ env.FGD_BUILD_DIR }}/p2ce/fgd-p2ce.zip
-            ${{ env.FGD_BUILD_DIR }}/templategame/fgd-templategame.zip
-            ${{ env.MD_BUILD_DIR }}/momentum/md-momentum.zip
-            ${{ env.MD_BUILD_DIR }}/p2ce/md-p2ce.zip
-            ${{ env.MD_BUILD_DIR }}/templategame/md-templategame.zip
+            ${{ env.FGD_BUILD_DIR }}/l4d2outbreak/fgd-l4d2outbreak.zip
+            ${{ env.MD_BUILD_DIR }}/l4d2outbreak/md-l4d2outbreak.zip
           fail_on_unmatched_files: true
 
       - name: Create Manual Release
@@ -127,10 +91,6 @@ jobs:
         with:
           tag_name: ${{ github.event.inputs.version }}
           files: |
-            ${{ env.FGD_BUILD_DIR }}/momentum/fgd-momentum.zip
-            ${{ env.FGD_BUILD_DIR }}/p2ce/fgd-p2ce.zip
-            ${{ env.FGD_BUILD_DIR }}/templategame/fgd-templategame.zip
-            ${{ env.MD_BUILD_DIR }}/momentum/md-momentum.zip
-            ${{ env.MD_BUILD_DIR }}/p2ce/md-p2ce.zip
-            ${{ env.MD_BUILD_DIR }}/templategame/md-templategame.zip
+            ${{ env.FGD_BUILD_DIR }}/l4d2outbreak/fgd-l4d2outbreak.zip
+            ${{ env.MD_BUILD_DIR }}/l4d2outbreak/md-l4d2outbreak.zip
           fail_on_unmatched_files: true
