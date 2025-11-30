@@ -14,7 +14,7 @@ on:
 name: Release Deploy
 jobs:
   release:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     
     env:
       FGD_BUILD_DIR: build
@@ -35,7 +35,7 @@ jobs:
         run: python -m pip install git+https://github.com/StrataSource/srctools.git
 
       - name: FGD build and folder copy
-        run: .\build.bat fgd outbreak
+        run: python ./build.py fgd outbreak
 
       - name: Zip l4d2outbreak FGD
         uses: thedoctor0/zip-release@master
@@ -45,7 +45,7 @@ jobs:
           filename: 'fgd-l4d2outbreak.zip'
 
       - name: MD build
-        run: .\build.bat md outbreak
+        run: python ./build.py md outbreak
 
       - name: Zip l4d2outbreak MD
         uses: thedoctor0/zip-release@master
