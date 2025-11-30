@@ -11,7 +11,7 @@
             "DefaultLightmapScale"		"16"
             "GameExe"		"l4d2outbreak.exe"
             "DefaultSolidEntity"		"func_detail"
-            "DefaultPointEntity"		"info_player_start"
+            "DefaultPointEntity"		"info_survivor_position"
             "BSP"		"vbsp.exe"
             "Vis"		"vvis.exe"
             "Light"		"vrad.exe"
