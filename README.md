@@ -21,6 +21,9 @@ The version of postcompiler that ships with Portal 2: Community Edition is kept 
         Valid modes are ALL, fgd, md  
         Valid games are ALL, p2ce, momentum, templategame
 
+## What next? 
+We have some basic documentation inside [docs](https://github.com/L4D-Community-Team/ob-fgd/tree/master/docs) to help you get started modifying the FGD, as well as the original [Unified FGD](https://github.com/TeamSpen210/HammerAddons/wiki/Unified-FGD) docs from HammerAddons.
+
 ## Credits
  * [TeamSpen210's HammerAddons](https://github.com/TeamSpen210/HammerAddons)
  * Some entity sprites are taken from: 

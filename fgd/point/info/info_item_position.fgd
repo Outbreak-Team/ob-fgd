@@ -5,7 +5,8 @@
 = info_item_position: "An entity that represents a possible item location in a map. " +
 	"Scripts can search for these entities and use them to spawn objects for different game modes."
 	[
-	model(studio) : "Helper Model"
+	model[!engine](studio) : "[H] Model" : "" : "The model shown in Hammer, to use for positioning."
+	
 	group(integer) : "Group" : 0 : "Group Number"
 	rarity[engine](integer) : "Rarity" : 0
 	rarity(choices) : "Rarity" : 0 : "Item rarity at this location" =

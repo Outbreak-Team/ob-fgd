@@ -6,6 +6,6 @@
 	// Inputs
 	input Strip(void) : "Removes all weapons."
 	input StripWeaponsAndSuit(void) : "Strip player's weapons and suit"
-	input StripActiveWeapon[OUBTREAK](void) : "Removes the active weapon."
-	input StripWeaponByClassname[OUBTREAK](string) : "Removes a weapon by classname, eg 'weapon_dieselcan'"
+	input StripActiveWeapon[OUTBREAK](void) : "Removes the active weapon."
+	input StripWeaponByClassname[OUTBREAK](string) : "Removes a weapon by classname, eg 'weapon_dieselcan'"
 	]
