@@ -1,0 +1,7 @@
+@PointClass base(WeaponSpawn) 
+	appliesto(OUTBREAK)
+= weapon_firearm_spawn: "Spawns the specified weapon from the firearms manifest"
+	[
+        firearm_weapon(string) : "Weapon ID" : "any" : "Options: 'Any' or a comma-delimited string of firearm manifest script names. Leave blank for none.\n" +
+                                                        "Only applicable in campaigns that use 'firearmweapons', or if director_firearm_weapon_override is set to 1."
+	]
