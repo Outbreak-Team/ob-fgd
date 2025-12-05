@@ -4,7 +4,7 @@
 = weapon_spawn: "Configurable Weapon Spawner"
 	[
 	weapon_selection[engine](string) : "Selection"
-	weapon_selection(choices) : "Selection" : "any_primary" : "Spawn the selected weapon or weapon category" =
+	weapon_selection(choices) : "Selection" : "any_primary" : "Spawn the selected weapon, weapon category or specify a specific weapon to spawn such as firearm manifest script names." =
 		[
 		"any": "Any primary or secondary weapon"
 		"any_pistol": "Any Pistol"
