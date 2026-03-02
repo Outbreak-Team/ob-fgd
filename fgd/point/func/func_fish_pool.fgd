@@ -3,7 +3,7 @@
 	iconsprite("editor/func_fish_pool")
 = func_fish_pool: "Creates a school of interactive fish that swim near this entity."
 	[
-	model(studio) : "World model" : "models/Junkola.mdl"
+	model(studio) : "World model" : "models/props/de_inferno/goldfish.mdl"
 	fish_count(integer) : "Fish Count" : 10 : "Number of Fish in this Pool"
 	max_range(float) : "Max Range" : 150 : "How far away a Fish can wander (max 255)"
 	]
