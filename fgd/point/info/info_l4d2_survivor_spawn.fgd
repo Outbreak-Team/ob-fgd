@@ -4,7 +4,8 @@
 = info_l4d2_survivor_spawn: "Spawn a L4D2 survivor"
 	[
 	character[engine](integer) : "Character" : 0
-	character(choices) : "Character" : 0 : "Which survivor to spawn here" =
+	character(choices) : "Character" : 0 : "Which survivor to spawn here.\n" +
+											"Use '!sb_rochelle' to manipulate in map I/O or VScript." =
 		[
 		0: "Nick"
 		1: "Rochelle"
