@@ -1,0 +1,30 @@
+@PointClass base(BaseEntityPoint) 
+	appliesto(OUTBREAK)
+	studio("models/chicken/chicken.mdl")
+= info_chicken_spawn: "An entity used to spawn a chicken."
+	[
+	holiday_hat(boolean) : "Holiday hat" : 0 : "Makes the chicken wear a holiday hat."
+	zombify_on_death(boolean) : "Zombify on death" : 0 : "Makes the chicken turn into a zombie upon death."
+	chicken_usable(boolean) : "Chicken usable by players" : 1 : "If set, allows the chicken to be usable by players."
+	flee_on_touch(boolean) : "Flee on touch" : 1 : "If set, the chicken will flee when touched by something."
+	flee_near_players(boolean) : "Flee near players" : 1 : "If set, the chicken will flee when near players."
+	flee_from_weapons(boolean) : "Flee from weapons" : 1 : "If set, the chicken will flee from weapon gunfire."
+	chicken_type(choices) : "Chicken type" : 6 =
+		[
+		0 : "Default"
+		1 : "Party Hat"
+		2 : "Ghost"
+		3 : "Sweater"
+		4 : "Bunny ears"
+		5 : "Pumpkin head"
+		6 : "Default (New)"
+		7 : "Party Hat (New)"
+		8 : "Zombie"
+		]
+
+	// Inputs
+	input SpawnChicken(void) : "Spawn a chicken now."
+
+	// Outputs
+	output OnSpawnChicken(void) : "Fired when the spawner creates a chicken."
+	]
