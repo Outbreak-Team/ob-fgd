@@ -1,32 +1,19 @@
-# Strata FGDs
-Hammer FGD files and assets for Strata games.
+# [Left 4 Dead 2: Outbreak](https://store.steampowered.com/app/2269240/Left_4_Dead_2_Outbreak) - Hammer FGD
 
-The repo contains a stripped-down version of [TeamSpen210's HammerAddons](https://github.com/TeamSpen210/HammerAddons).
+Outbreak's Hammer FGD source files and assets.
 
-The version of postcompiler that ships with Portal 2: Community Edition is kept in [`StrataSource/HammerAddons`](https://github.com/StrataSource/HammerAddons), separate from the game FGDs.
+This repo is a heavily modified fork of [Strata Source's FGD](https://github.com/StrataSource/FGD) of which itself was originally a stripped-down version of [TeamSpen210's HammerAddons](https://github.com/TeamSpen210/HammerAddons) with entity sprite credits attributed to [various authors](https://github.com/TeamSpen210/HammerAddons/wiki/Sprite-Credits).
 
-## How?
-1. Install Python from https://python.org/downloads. Minimum requirement is Python 3.10
-2. Install Strata's fork of srctools
-    ```
-    python -m pip install git+https://github.com/StrataSource/srctools.git
-    ```
-3. EITHER
-    - Double click build.bat and follow the instructions
-    - Run build.bat (or execute python build.py) in a command line:
-        ```
-        build.bat (mode) (game)
-        ```
+New commits [automatically create a release](https://github.com/Outbreak-Team/ob-fgd/releases).
 
-        Valid modes are ALL, fgd, md  
-        Valid games are ALL, p2ce, momentum, templategame
+## Help
 
-## What next? 
-We have some basic documentation inside [docs](https://github.com/L4D-Community-Team/ob-fgd/tree/master/docs) to help you get started modifying the FGD, as well as the original [Unified FGD](https://github.com/TeamSpen210/HammerAddons/wiki/Unified-FGD) docs from HammerAddons.
+See [Outbreak's documentation](https://github.com/L4D-Community-Team/ob-fgd/tree/master/docs) and [Unified FGD's documentation](https://github.com/TeamSpen210/HammerAddons/wiki/Unified-FGD) for help with modifying the FGD.
 
-## Credits
- * [TeamSpen210's HammerAddons](https://github.com/TeamSpen210/HammerAddons)
- * Some entity sprites are taken from: 
-   * [The TF2 Ultimate Mapping Resource Pack](http://forums.tf2maps.net/showthread.php?t=4674)
-   * [ZPS: Supplemental Hammer Icons](http://www.necrotalesgames.com/tools/index.php)
-   * [ts2do's HL FGDs](http://halflife2.filefront.com/file/HalfLife_2_Upgraded_Base_FGDs;48139)
+## Build
+
+Install both [Python](https://python.org/downloads) (v3.10+) then srctools with `python -m pip install git+https://github.com/StrataSource/srctools.git`.
+
+Run `build.bat fgd outbreak` or `build.py`.
+
+### \- [Outbreak Team](https://outbreak.team/)
