@@ -1,4 +1,4 @@
-@BaseClass base(BaseEntityAnimating, SetModel, BreakableProp)
+@BaseClass base(BaseEntityAnimating, SetModel, BreakableProp, Glow)
 	studioprop()
 	sphere(fademindist)
 	sphere(fademaxdist)
@@ -24,6 +24,7 @@
 	animateeveryframe(boolean) : "Animate Every Frame" : 1 : "Force this prop to animate every frame. This ensures it immediately transitions to the next animation, but means it's contantly checking this."
 
 	lagcompensate[OUTBREAK](boolean) : "Lag Compensation" : 0 : "Set to Yes to lag compensate this prop, should be use very sparingly!"
+	updatechildren[OUTBREAK](boolean) : "Update Children" : 0 : "Update touches for any children that are attached to attachment points as this prop animates. This allows SetParentAttached triggers or func_brushes to touch properly."
 	glowbackfacemult[OUTBREAK](float) : "Glow backface Multiplier" : "1.0" : "What to multiply glow by on backfaces,"
 
 	// Inputs

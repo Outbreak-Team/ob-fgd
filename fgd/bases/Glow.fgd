@@ -1,0 +1,19 @@
+@BaseClass = Glow
+	[
+	glowstate[engine](integer) : "Glow State" : 0
+	glowstate[OUTBREAK](choices) : "Glow State" : 0 =
+		[
+		0: "Off"
+		1: "+use"
+		2: "Look-at"
+		3: "On"
+		]
+
+	glowrange[OUTBREAK](integer) : "Glow Range" : 0 : "Range at which the glow becomes visible. (0 = always visible)"
+	glowrangemin[OUTBREAK](integer) : "Glow Range Min" : 0 : "Range at which the glow stops being visible. (0 = always visible)"
+	glowcolor[OUTBREAK](color255) : "Glow Color Override (R G B)" : "0 0 0" : "Change the render color of the glow."
+
+	// Inputs
+	input StartGlowing[OUTBREAK](void) : "Turn on a permanent glow effect for this prop."
+	input StopGlowing[OUTBREAK](void) : "Turn off this prop's glow effect."
+	]

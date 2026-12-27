@@ -1,4 +1,4 @@
-@PointClass base(BasePropPhysics, SetModel)
+@PointClass base(BasePropPhysics, SetModel, Glow)
 	studioprop() 
 	sphere(fademindist) 
 	sphere(fademaxdist) 
@@ -19,6 +19,13 @@
 		[
 		0: "Default"
 		1: "Explosive"
+		]
+
+	breakabletype[OUTBREAK](choices) : "Breakable By" : 0 : "Who can break this?" =
+		[
+		0: "Everyone"
+		1: "All Infected"
+		2: "Only Tanks"
 		]
 
 	// Inputs

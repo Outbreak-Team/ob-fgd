@@ -19,7 +19,8 @@
 	depthblurstrength(float) : "Depth-blur effect strength [0..x]" : "0"
 	screenblurstrength(float) : "Full-screen blur strength [0..1]" : "0"
 	filmgrainstrength[!OUTBREAK](float) : "Film grain strength [0..x]" : "0"
-	grainstrength[OUTBREAK](float) : "Film grain strength [0..x]" : "0"
+	grainstrength[OUTBREAK](float) : "Film grain strength [0..x]" : "1"
+	topvignettestrength[OUTBREAK](float) : "Top-of-screen vignette strength [0..1]" : "1"
 
 	spawnflags(flags)  =
 		[

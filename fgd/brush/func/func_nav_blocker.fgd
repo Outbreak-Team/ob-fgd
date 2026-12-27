@@ -3,4 +3,5 @@
 = func_nav_blocker: "A brush entity that can block nav areas touching its AABB."
 	[
 	StartDisabled(boolean) : "Start Disabled" : 0
+	affectsflow[OUTBREAK](boolean) : "Affects Flow?" : 0 : "Does this func_nav_blocker block flow in the level? Only func_nav_blockers with this enabled will cause flow recomputation on blocking/unblocking."
 	]
