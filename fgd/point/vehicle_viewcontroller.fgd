@@ -1,5 +1,5 @@
 @PointClass base(BaseDriveableVehicle)
-	appliesto(+USE_VEHICLES)
+	appliesto(+USE_VEHICLES, -OUTBREAK)
 	studioprop()
 = vehicle_viewcontroller: "Vehicle hack to control player view"
 	[

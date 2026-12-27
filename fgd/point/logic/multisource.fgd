@@ -1,0 +1,15 @@
+@PointClass base(BaseEntityPoint)
+	appliesto(OUTBREAK)
+	iconsprite("editor/logic_branch_listener.vmt")
+= multisource: "HL1 Legacy: Combines multiple inputs. Superseded by logic_branch_listener. " +
+	"Up to 32 entities can target this one. Each toggles on or off when it sends Use, " +
+	"and OnTrigger fires when they are all on. Can also be the 'master' of buttons, doors and triggers."
+	[
+	globalstate(string) : "Global State" : : "If set, this global state must also be on."
+
+	// Inputs
+	input Use(void) : "Toggle the entity that sent this."
+
+	// Outputs
+	output OnTrigger(void) : "Fired when everything is on."
+	]

@@ -1,5 +1,5 @@
 @PointClass base(BaseDriveableVehicle, SetModel)
-	appliesto(+USE_VEHICLES)
+	appliesto(+USE_VEHICLES, -OUTBREAK)
 	studioprop()
 	color(240 180 250) 
 = prop_vehicle_choreo_generic: "Generic vehicle used for complex choreography and other scripted scenes."

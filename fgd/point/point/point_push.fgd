@@ -1,5 +1,5 @@
 @PointClass base(BaseEntityPoint)
-	appliesto(P2CE)
+	appliesto(P2CE, OUTBREAK)
 	sphere(radius) 
 	sphere(inner_radius) 
 	studio("models/editor/cone_helper.mdl") 

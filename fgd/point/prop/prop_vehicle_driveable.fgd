@@ -3,4 +3,8 @@
 	studioprop() 
 = prop_vehicle_driveable: "Generic driveable studiomodel vehicle."
 	[
+	spawnflags(flags) : "spawnflags" =
+		[
+		1: "Always Think (Run physics every frame)" : 0
+		]
 	]

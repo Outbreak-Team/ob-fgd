@@ -1,0 +1,7 @@
+@PointClass base(BaseEntityAnimating)
+	appliesto(OUTBREAK)
+	studio("models/can.mdl")
+= item_sodacan: "HL1 Legacy: Soda can that gives 1 health when touched. Normally created by env_beverage. " +
+	"Requires 'models/can.mdl', which isn't included with the game."
+	[
+	]

@@ -1,0 +1,11 @@
+@PointClass base(BaseEntityPoint)
+	appliesto(OUTBREAK)
+	studioprop("models/editor/camera.mdl")
+= point_deathfall_camera: "A camera entity that players falling to their deaths look through."
+	[
+	fov(float) : "Field of view" : 90 : "Player FOV"
+	fov_rate(float) : "Seconds to reach FOV target" : "1.0" : "Amount of time it should take to reach the specified FOV"
+
+	// Inputs
+	input Enable(void) : "Make the !activator look through this camera."
+	]
